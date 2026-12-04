@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "version": "0.11.0",
+  "tag": "v0.11.0",
+  "publishedAt": "2026-12-03T08:51:37.000Z",
+  "releaseUrl": "https://sd-release.hagicode.com/",
+  "assets": [
+    {
+      "platform": "linux",
+      "name": "SuperDucky-0.11.0-linux-x64.tar.gz",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.11.0/SuperDucky-0.11.0-linux-x64.tar.gz",
+      "size": 237234569
+    },
+    {
+      "platform": "linux",
+      "name": "SuperDucky-0.11.0-x64.AppImage",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.11.0/SuperDucky-0.11.0-x64.AppImage",
+      "size": 241924600
+    },
+    {
+      "platform": "linux",
+      "name": "SuperDucky-linux-x64-0.11.0.zip",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.11.0/SuperDucky-linux-x64-0.11.0.zip",
+      "size": 238399189
+    },
+    {
+      "platform": "windows",
+      "name": "SuperDucky.0.11.0.exe",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.11.0/SuperDucky.0.11.0.exe",
+      "size": 173521189
+    },
+    {
+      "platform": "windows",
+      "name": "SuperDucky.0.11.0.msix",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.11.0/SuperDucky.0.11.0.msix",
+      "size": 286914859
+    },
+    {
+      "platform": "windows",
+      "name": "SuperDucky.Setup.0.11.0.exe",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.11.0/SuperDucky.Setup.0.11.0.exe",
+      "size": 200993338
+    }
+  ]
+}
