@@ -2,8 +2,8 @@
   "name": "@hagicode/superducky-release",
   "version": "0.0.1",
   "private": true,
-  "type": "module",
   "description": "SuperDucky release site and release.json feed - built with Astro",
+  "type": "module",
   "scripts": {
     "fetch:release": "node ./scripts/fetch-latest-release.mjs",
     "dev": "astro dev --host 127.0.0.1",
@@ -11,14 +11,14 @@
     "preview": "astro preview",
     "astro": "astro",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vp test run"
   },
   "dependencies": {
     "astro": "^7.3.8"
   },
   "devDependencies": {
     "typescript": "^6.0.3",
-    "vitest": "^5.0.5"
+    "vite-plus": "catalog:"
   },
   "packageManager": "pnpm@12.16.1"
 }

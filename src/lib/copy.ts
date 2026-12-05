@@ -1,35 +1,35 @@
 // UI strings for the two static pages. Version numbers, dates and asset names are never translated.
-import type { PlatformId } from "./release-data.ts";
+import type { PlatformId } from "./release-data.ts"
 
-export type SiteLocale = "en" | "zh-CN";
+export type SiteLocale = "en" | "zh-CN"
 
 export interface SiteCopy {
-  htmlTitle: string;
-  description: string;
-  kicker: string;
-  title: string;
-  lead: string;
-  latest: string;
-  version: string;
-  published: string;
-  downloads: string;
-  notes: string;
-  notesEmpty: string;
-  storeTitle: string;
-  storeNote: string;
-  storeLink: string;
-  feedTitle: string;
-  feedNote: string;
-  allReleases: string;
-  officialSite: string;
-  officialSiteHref: string;
-  switchLabel: string;
-  switchHref: string;
-  platformLabels: Record<PlatformId, string>;
+  htmlTitle: string
+  description: string
+  kicker: string
+  title: string
+  lead: string
+  latest: string
+  version: string
+  published: string
+  downloads: string
+  notes: string
+  notesEmpty: string
+  storeTitle: string
+  storeNote: string
+  storeLink: string
+  feedTitle: string
+  feedNote: string
+  allReleases: string
+  officialSite: string
+  officialSiteHref: string
+  switchLabel: string
+  switchHref: string
+  platformLabels: Record<PlatformId, string>
 }
 
-export const MICROSOFT_STORE_URL = "https://apps.microsoft.com/detail/9ndbtdkqbx30";
-export const GITHUB_RELEASES_URL = "https://github.com/HagiCode-org/SuperDucky.Release/releases";
+export const MICROSOFT_STORE_URL = "https://apps.microsoft.com/detail/9ndbtdkqbx30"
+export const GITHUB_RELEASES_URL = "https://github.com/HagiCode-org/SuperDucky.Release/releases"
 
 export const COPY: Record<SiteLocale, SiteCopy> = {
   en: {
@@ -80,4 +80,4 @@ export const COPY: Record<SiteLocale, SiteCopy> = {
     switchHref: "/",
     platformLabels: { windows: "Windows", macos: "macOS", linux: "Linux", other: "其他文件" },
   },
-};
+}
