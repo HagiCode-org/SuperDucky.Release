@@ -35,10 +35,11 @@ Use pnpm only. Never run npm or yarn, and never create `package-lock.json` or `y
 
 ```bash
 pnpm install --frozen-lockfile   # install the locked dependencies
-pnpm test                        # run the vitest tests (fixtures only, no network)
+pnpm test                        # run the tests via vp test run (Vite+ on Vitest; fixtures only, no network)
 pnpm run fetch:release           # write src/data/release.generated.json from the latest stable release
 pnpm run build                   # fetch, build dist/ and verify the output
 pnpm run dev                     # start a local development server
+pnpm run typecheck               # tsc --noEmit
 ```
 
 For an offline build, set `RELEASE_API_FIXTURE=test/fixtures/releases-valid.json`. That output is test data and must not be published.
