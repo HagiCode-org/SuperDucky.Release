@@ -4,13 +4,15 @@
 
 SuperDucky(超级丫丫)发行版的公开下载镜像。SuperDucky 是一款面向 PC 游戏的跨平台桌面模组管理器,支持逃离鸭科夫、深空当铺(Probably Stolen)和以撒的结合(The Binding of Isaac)。
 
-**[官网](https://sd.hagicode.com/)** · **[Microsoft Store](https://apps.microsoft.com/detail/9ndbtdkqbx30)** · **[发行版](https://github.com/HagiCode-org/SuperDucky.Release/releases)** · **[发行版站点](https://sd-release.hagicode.com/)**
+**[官网](https://sd.hagicode.com/)** · **[在线试用](https://sd-demo.hagicode.com)** · **[Microsoft Store](https://apps.microsoft.com/detail/9ndbtdkqbx30)** · **[发行版](https://github.com/HagiCode-org/SuperDucky.Release/releases)** · **[发行版站点](https://sd-release.hagicode.com/)**
 
 ![超级丫丫介绍](images/introduction-zh.gif)
 
 *本页图片是根据应用菜单绘制的动态示意图,并非录屏。*
 
 ## 下载
+
+不想先安装?可以用电脑浏览器打开[网页演示版](https://sd-demo.hagicode.com)试用界面,里面的数据都是虚构的。
 
 - [Microsoft Store](https://apps.microsoft.com/detail/9ndbtdkqbx30)
 - [最新版与历史版本](https://github.com/HagiCode-org/SuperDucky.Release/releases)
