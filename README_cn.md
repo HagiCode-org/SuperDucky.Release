@@ -62,7 +62,7 @@ SuperDucky(超级丫丫)发行版的公开下载镜像。SuperDucky 是一款面
 - `scripts/fetch-latest-release.mjs` 从最新的稳定 GitHub 发行版写入 `src/data/release.generated.json`。草稿和预发布版本会被跳过。生成的文件不提交到仓库。
 - `src/data/release.ts` 是唯一读取该文件的模块。中英文页面(`src/pages/`)和版本信息文件(`src/pages/release.json.ts`)都使用它,因此两者不会不一致。
 - `test/` 存放测试。`test/fixtures/` 存放固定的 GitHub API 响应,测试因此不访问网络。
-- `.github/workflows/release-site-publish.yml` 每 6 小时运行一次。只有当线上的 `release.json` 缺失或版本与最新稳定版本不同时才发布。手动运行可以强制发布。
+- `.github/workflows/release-site-publish.yml` 每 6 小时运行一次。线上的 `release.json` 缺失、无法读取或版本与最新稳定版本不同时发布。推送到 `main` 以及勾选 `force` 的手动运行，都会直接发布。
 
 命令在本目录下运行(只使用 pnpm):
 
