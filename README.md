@@ -62,7 +62,7 @@ The site is an Astro project managed with pnpm. The layout:
 - `scripts/fetch-latest-release.mjs` writes `src/data/release.generated.json` from the newest stable GitHub release. Drafts and prereleases are skipped. The generated file is not committed.
 - `src/data/release.ts` is the only module that reads that file. The English and Chinese pages (`src/pages/`) and the feed (`src/pages/release.json.ts`) both use it, so they cannot disagree.
 - `test/` holds the tests. `test/fixtures/` holds fixed GitHub API responses, so the tests never use the network.
-- `.github/workflows/release-site-publish.yml` runs every 6 hours. It publishes only when the live `release.json` is missing or shows a different version than the latest stable release. A manual run can force a publish.
+- `.github/workflows/release-site-publish.yml` runs every 6 hours. It publishes when the live `release.json` is missing or unreadable, or shows a different version than the latest stable release. A push to `main` and a manual run with `force` publish regardless.
 
 Commands, run from this directory (pnpm only):
 
