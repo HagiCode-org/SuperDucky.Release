@@ -25,3 +25,13 @@ Thumbs.db
 .vscode/
 *.swp
 .vitest/
+
+# macOS
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+__MACOSX/
