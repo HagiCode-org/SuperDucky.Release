@@ -1,5 +1,6 @@
 ---
 // Shared release page for every locale. Reads the same data module as release.json, so the two always agree.
+import Header from "@hagicode/hagilight/Header";
 import { release } from "../data/release.ts";
 import { PLATFORM_IDS } from "../lib/release-data.ts";
 import { COPY, GITHUB_RELEASES_URL, MICROSOFT_STORE_URL, type SiteLocale } from "../lib/copy.ts";
@@ -28,11 +29,18 @@ const assets = PLATFORM_IDS.flatMap((platform) => release.assets.filter((asset) 
     <title>{copy.htmlTitle}</title>
   </head>
   <body>
+    <Header
+      locale={locale === "en" ? "en-US" : "zh-CN"}
+      brand={{ name: "SuperDucky", logo: false, href: locale === "en" ? "/" : "/zh-CN/" }}
+      nav={[{ label: copy.officialSite, href: copy.officialSiteHref }]}
+      languages={[
+        { lang: "en-US", href: "/" },
+        { lang: "zh-CN", href: "/zh-CN/" },
+      ]}
+      links={{ siteId: "superducky-release", siteUrl: "https://sd-release.hagicode.com", overrides: { github: { href: GITHUB_RELEASES_URL } } }}
+      class="release-header"
+    />
     <div class="shell">
-      <header class="site-header">
-        <p class="brand">SuperDucky</p>
-        <a class="switch" href={copy.switchHref} hreflang={locale === "en" ? "zh-CN" : "en"}>{copy.switchLabel}</a>
-      </header>
 
       <main>
         <section class="intro">

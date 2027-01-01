@@ -23,8 +23,6 @@ export interface SiteCopy {
   allReleases: string
   officialSite: string
   officialSiteHref: string
-  switchLabel: string
-  switchHref: string
   platformLabels: Record<PlatformId, string>
 }
 
@@ -52,8 +50,6 @@ export const COPY: Record<SiteLocale, SiteCopy> = {
     allReleases: "All releases on GitHub",
     officialSite: "Official site",
     officialSiteHref: "https://sd.hagicode.com/en-US/",
-    switchLabel: "简体中文",
-    switchHref: "/zh-CN/",
     platformLabels: { windows: "Windows", macos: "macOS", linux: "Linux", other: "Other files" },
   },
   "zh-CN": {
@@ -76,8 +72,6 @@ export const COPY: Record<SiteLocale, SiteCopy> = {
     allReleases: "GitHub 上的全部版本",
     officialSite: "官网",
     officialSiteHref: "https://sd.hagicode.com/",
-    switchLabel: "English",
-    switchHref: "/",
     platformLabels: { windows: "Windows", macos: "macOS", linux: "Linux", other: "其他文件" },
   },
 }
