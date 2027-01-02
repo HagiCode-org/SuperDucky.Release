@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "version": "0.14.0",
+  "tag": "v0.14.0",
+  "publishedAt": "2027-01-02T00:01:51.000Z",
+  "releaseUrl": "https://sd-release.hagicode.com/",
+  "assets": [
+    {
+      "platform": "macos",
+      "name": "SuperDucky-0.14.0-arm64.dmg",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.14.0/SuperDucky-0.14.0-arm64.dmg",
+      "size": 182398127
+    },
+    {
+      "platform": "linux",
+      "name": "SuperDucky-0.14.0-linux-x64.tar.gz",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.14.0/SuperDucky-0.14.0-linux-x64.tar.gz",
+      "size": 238633290
+    },
+    {
+      "platform": "linux",
+      "name": "SuperDucky-0.14.0-x64.AppImage",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.14.0/SuperDucky-0.14.0-x64.AppImage",
+      "size": 243280376
+    },
+    {
+      "platform": "macos",
+      "name": "SuperDucky-0.14.0-x64.dmg",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.14.0/SuperDucky-0.14.0-x64.dmg",
+      "size": 189580752
+    },
+    {
+      "platform": "macos",
+      "name": "SuperDucky-darwin-arm64-0.14.0.zip",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.14.0/SuperDucky-darwin-arm64-0.14.0.zip",
+      "size": 182206729
+    },
+    {
+      "platform": "macos",
+      "name": "SuperDucky-darwin-x64-0.14.0.zip",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.14.0/SuperDucky-darwin-x64-0.14.0.zip",
+      "size": 189427282
+    },
+    {
+      "platform": "linux",
+      "name": "SuperDucky-linux-x64-0.14.0.zip",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.14.0/SuperDucky-linux-x64-0.14.0.zip",
+      "size": 239882477
+    },
+    {
+      "platform": "windows",
+      "name": "SuperDucky.0.14.0.exe",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.14.0/SuperDucky.0.14.0.exe",
+      "size": 175916649
+    },
+    {
+      "platform": "windows",
+      "name": "SuperDucky.0.14.0.msix",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.14.0/SuperDucky.0.14.0.msix",
+      "size": 288129152
+    },
+    {
+      "platform": "windows",
+      "name": "SuperDucky.Setup.0.14.0.exe",
+      "url": "https://github.com/HagiCode-org/SuperDucky.Release/releases/download/v0.14.0/SuperDucky.Setup.0.14.0.exe",
+      "size": 203132914
+    }
+  ]
+}
