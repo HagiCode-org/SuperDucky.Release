@@ -17,6 +17,8 @@ Want a look before installing? Try the [web demo](https://sd-demo.hagicode.com) 
 - [Microsoft Store](https://apps.microsoft.com/detail/9ndbtdkqbx30)
 - [Latest and earlier versions](https://github.com/HagiCode-org/SuperDucky.Release/releases)
 
+macOS: download `SuperDucky-<version>-arm64.dmg` (Apple silicon) or `-x64.dmg` (Intel). The build is not signed or notarized, so macOS blocks it the first time. Open "System Settings → Privacy & Security" and click "Open Anyway", or run `xattr -dr com.apple.quarantine /Applications/SuperDucky.app`. It has no mod security scan and cannot write changes for The Binding of Isaac.
+
 ## A closer look
 
 ### Mod management

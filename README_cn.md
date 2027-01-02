@@ -17,6 +17,8 @@ SuperDucky(超级丫丫)发行版的公开下载镜像。SuperDucky 是一款面
 - [Microsoft Store](https://apps.microsoft.com/detail/9ndbtdkqbx30)
 - [最新版与历史版本](https://github.com/HagiCode-org/SuperDucky.Release/releases)
 
+macOS 请下载 `SuperDucky-<version>-arm64.dmg`(Apple 芯片)或 `-x64.dmg`(Intel)。安装包没有签名和公证,首次打开会被系统拦截。到“系统设置 → 隐私与安全性”点击“仍要打开”,或执行 `xattr -dr com.apple.quarantine /Applications/SuperDucky.app`。macOS 版没有模组安全扫描,《以撒的结合》不能写入。
+
 ## 功能一览
 
 ### 模组管理
